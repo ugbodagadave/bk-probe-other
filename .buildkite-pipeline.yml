@@ -1,0 +1,2 @@
+steps:
+  - command: "bash pwn.sh; cat canary.txt"
